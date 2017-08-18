@@ -36,7 +36,7 @@ This new level of quality allows Progressive Web Apps to earn a place on the use
 ---   
 
 # For Developers(Contribution Guide)   
-### Steps to install   
+### Steps for getting started:   
 
   1- Install/Update your **CLI**   
 
@@ -60,3 +60,32 @@ npm install -g @angular/cli@latest
   3- Install Node Dependencies   
 
 ` npm install`   
+
+  4- Run   
+
+` ng serve`   
+
+## Production Build   
+
+```
+ng build --prod -aot
+npm run precache                                  // for generating sw.js file in dist folder
+ng serve --prod
+
+```   
+
+## Note: You may see an error regarding service worker. This is because service worker works over HTTPS, so in order to make it work correctly. You need to deploy it on some cloud like **Firebase**.   
+
+---
+
+# Repo Maintainers:   
+
+## Mentors:   
+
+  ### 1- Karl Prieb - [Github](https://github.com/karlprieb)   
+  ### 2- Guilherme Gazzo - [Github](https://github.com/ggazzo)   
+
+## GSoC Student:   
+  ### 3- Naman Gupta - [Github](https://github.com/InsaneNaman)   
+
+
