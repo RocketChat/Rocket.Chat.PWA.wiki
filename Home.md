@@ -24,12 +24,12 @@ _**About**_ : In this, i added more basic config files and components.
 _**About**_ : This PR, holds almost all the work done.    
 _**Reason**_ : The PR got messed up a lot because of a lot of commits. So, i added new clean PR([#29](https://github.com/RocketChat/Rocket.Chat.PWA/pull/21)) was made after this.   
 * ([#29](https://github.com/RocketChat/Rocket.Chat.PWA/pull/29)) - **Merged**   
-_**About**_ : This PR, was a cleaner version of PR- ([#21](https://github.com/RocketChat/Rocket.Chat.PWA/pull/21)) with 1-2 more commits. **This PR can be referenced to see the main codebase.**      
+_**About**_ : This PR, was a cleaner version of PR- ([#21](https://github.com/RocketChat/Rocket.Chat.PWA/pull/21)) with 1-2 more commits. **This PR can be referenced to see the main codebase.**    
+
+## Issues
+  * ([#22](https://github.com/RocketChat/Rocket.Chat.PWA/issues/22 ))- To track the milestone in the intial stages only. 
      
      
-
-
-1-
 # About PWA
 _As mentioned at **Google Developers Site** ([here](https://developers.google.com/web/progressive-web-apps/)) PWA bears these following features:_
 
