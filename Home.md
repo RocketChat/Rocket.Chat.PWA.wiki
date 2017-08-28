@@ -1,6 +1,35 @@
 
- This is <a href="https://www.rocket.chat">Rocket.Chat</a>'s PWA GSoC branch based on ****************Angular 4****************. This branch is a part of ****************GSoC'2017****************. All the work done under this branch is part of GSoC. This branch was started from scratch and all the code was written under during GSoC.
+ This is <a href="https://www.rocket.chat">Rocket.Chat</a>'s PWA GSoC branch based on ****************Angular 4****************. This whole branch is a part of ****************GSoC'2017****************. This branch was started from scratch and all the code was written during GSoC.
 ---
+
+# All about Hack: 
+## Before I Got Selected: 
+  * ([#12](https://github.com/RocketChat/Rocket.Chat.PWA/pull/12)) - **Closed**   
+_**About**_ : In this, i updated readme (docs) for getting started, added the procedure to test and also deployed a demo on firebase.   
+_**Reason**_ : Previously, App was built on the top of Polymer but we were about to drop polymer and adapt Angular for GSoC Project,   
+  * ([#13](https://github.com/RocketChat/Rocket.Chat.PWA/pull/13)) - **Closed**   
+_**About**_ : In this, i upgraded codebase to Polymer 2.0 from Polymer 1.0.   
+_**Reason**_ : Same as reason as of #12   
+
+## Project Proposal - ([https://goo.gl/HpCa1M](https://goo.gl/HpCa1M))
+## After I Got Selected: 
+  * ([#16](https://github.com/RocketChat/Rocket.Chat.PWA/pull/16)) - **Closed**   
+_**About**_ : In this, i initialised the project using **angular-cli** and added basic components.   
+_**Reason**_ : The tree structure of containing folder wasn't right, so this PR was closed and another patched PR was made ([#17](https://github.com/RocketChat/Rocket.Chat.PWA/pull/17))   
+  * ([#17](https://github.com/RocketChat/Rocket.Chat.PWA/pull/16)) - **Merged**   
+_**About**_ : This PR, was a patched version of ([#16](https://github.com/RocketChat/Rocket.Chat.PWA/pull/16))   
+* ([#19](https://github.com/RocketChat/Rocket.Chat.PWA/pull/19)) - **Merged**   
+_**About**_ : In this, i added more basic config files and components.   
+* ([#21](https://github.com/RocketChat/Rocket.Chat.PWA/pull/21)) - **Closed**   
+_**About**_ : This PR, holds almost all the work done.    
+_**Reason**_ : The PR got messed up a lot because of a lot of commits. So, i added new clean PR([#29](https://github.com/RocketChat/Rocket.Chat.PWA/pull/21)) was made after this.   
+* ([#29](https://github.com/RocketChat/Rocket.Chat.PWA/pull/29)) - **Merged**   
+_**About**_ : This PR, was a cleaner version of PR- ([#21](https://github.com/RocketChat/Rocket.Chat.PWA/pull/21)) with 1-2 more commits. **This PR can be referenced to see the main codebase.**      
+     
+     
+
+
+1-
 # About PWA
 _As mentioned at **Google Developers Site** ([here](https://developers.google.com/web/progressive-web-apps/)) PWA bears these following features:_
 
