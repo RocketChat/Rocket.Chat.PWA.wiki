@@ -10,7 +10,7 @@
 	* [x] Open channels (10-14/07)
 	* [x] Send and receive messages (10-14/07)
 
-* [] Advanced features
+* [ ] Advanced features
 	* [x] Service Worker Implementation
 		* [x] Application Shell Architecture (17-21/07)
 		* [x] Offline access / background sync (24-28/07)
